@@ -52,7 +52,7 @@ class TabSpaceElement implements DocumentElement{
 
 class Document{
     private List<DocumentElement> documentElements=new ArrayList<>();
-    public void addElement(DocumentElement e){
+    public void addElement(DocumentElement e){ //..
         documentElements.add(e);
     }
     public String render(){
