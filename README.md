@@ -5,5 +5,5 @@ In this Repo i will be storing my Mini LLD projects which i will be creating whi
 
 
 Projects are 
-1. GoogleDocs - its a Document editor , a simple structure where i will be following the SOLID principles
+1. Document Editor - its like a Google Docs but basic , a simple structure where i will be following the SOLID principles
 2. Factory Design Pattern - its for  Factory Design Patterns. 
